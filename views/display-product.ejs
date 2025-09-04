@@ -1,0 +1,18 @@
+<table border="1">
+    <tr>
+        <th>ID</th>
+        <th>Name</th>
+        <th>Price</th>
+        <th>Details</th>
+        
+    </tr>
+    <%for(var i=0;i<myData.length;i++){%>
+        <tr>
+            <td><%= i+1 %></td>
+            <td><%= myData[i].pname %></td>
+            <td><%= myData[i].pprice  %></td>
+            <td><%= myData[i].pdetails  %></td>
+        </tr>
+
+    }%>
+</table>
